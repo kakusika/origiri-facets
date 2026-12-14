@@ -1,0 +1,8 @@
+[book]
+title = "Origiri Facets docs"
+lang  = "en"
+dest  = "dist"
+
+[build]
+base  = "/origiri-facets"
+kinds = ["*", "!config", "!index"]
